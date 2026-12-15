@@ -29,6 +29,6 @@ jobs:
       - uses: docker/build-push-action@v7
         with:
           push: true
-          tags: ghcr.io/<tài-khoản>/ai1308-ghcr:latest
+          tags: ghcr.io/hnimgnauq0403/ai1308-ghcr:latest
     
   
